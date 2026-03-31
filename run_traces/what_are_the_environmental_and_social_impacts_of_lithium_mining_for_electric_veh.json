@@ -1,0 +1,361 @@
+[
+  {
+    "step": "plan",
+    "agent": "PlannerAgent",
+    "input_payload": {
+      "question": "What are the environmental and social impacts of lithium mining for electric vehicle batteries?"
+    },
+    "output_payload": {
+      "sub_questions": [
+        "What is the core problem or topic being studied?",
+        "What mechanisms or components explain how it works?",
+        "What are the main innovations, impacts, or proposed mitigations?"
+      ],
+      "keywords": [
+        [
+          "What",
+          "are",
+          "the",
+          "environmental",
+          "and"
+        ],
+        [
+          "What",
+          "are",
+          "the",
+          "environmental",
+          "and",
+          "mechanism"
+        ],
+        [
+          "What",
+          "are",
+          "the",
+          "environmental",
+          "and",
+          "applications",
+          "limitations"
+        ]
+      ],
+      "scope": "Focused overview of: What are the environmental and social impacts of lithium mining for electric vehicle batteries?"
+    }
+  },
+  {
+    "step": "initial_retrieve",
+    "agent": "RetrieverAgent",
+    "input_payload": {
+      "sub_question": "What is the core problem or topic being studied?",
+      "keywords": [
+        "What",
+        "are",
+        "the",
+        "environmental",
+        "and"
+      ]
+    },
+    "output_payload": {
+      "snippets": [
+        {
+          "text": "The Transformer replaces recurrence with self-attention, allowing each token to attend to all others in parallel. The model uses multi-head attention, positional encodings, residual connections, and feed-forward sublayers.",
+          "url": "https://arxiv.org/abs/1706.03762",
+          "title": "Attention Is All You Need"
+        },
+        {
+          "text": "Transformers became foundational for modern language models because they scale well with data and compute and handle long-range dependencies more effectively than many earlier recurrent architectures.",
+          "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+          "title": "Transformer (machine learning model)"
+        }
+      ]
+    }
+  },
+  {
+    "step": "initial_summarize",
+    "agent": "SummarizerAgent",
+    "input_payload": {
+      "sub_question": "What is the core problem or topic being studied?",
+      "snippets": [
+        {
+          "text": "The Transformer replaces recurrence with self-attention, allowing each token to attend to all others in parallel. The model uses multi-head attention, positional encodings, residual connections, and feed-forward sublayers.",
+          "url": "https://arxiv.org/abs/1706.03762",
+          "title": "Attention Is All You Need"
+        },
+        {
+          "text": "Transformers became foundational for modern language models because they scale well with data and compute and handle long-range dependencies more effectively than many earlier recurrent architectures.",
+          "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+          "title": "Transformer (machine learning model)"
+        }
+      ]
+    },
+    "output_payload": {
+      "facts": [
+        {
+          "claim": "The Transformer replaces recurrence with self-attention, allowing each token to attend to all others in parallel. The model uses multi-head attention, positional encodings, residual connections, and feed-forward sublayers.",
+          "source_url": "https://arxiv.org/abs/1706.03762",
+          "confidence": 0.8,
+          "sub_question": "What is the core problem or topic being studied?",
+          "possibly_unreliable": false
+        },
+        {
+          "claim": "Transformers became foundational for modern language models because they scale well with data and compute and handle long-range dependencies more effectively than many earlier recurrent architectures.",
+          "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+          "confidence": 0.8,
+          "sub_question": "What is the core problem or topic being studied?",
+          "possibly_unreliable": false
+        }
+      ]
+    }
+  },
+  {
+    "step": "initial_retrieve",
+    "agent": "RetrieverAgent",
+    "input_payload": {
+      "sub_question": "What mechanisms or components explain how it works?",
+      "keywords": [
+        "What",
+        "are",
+        "the",
+        "environmental",
+        "and",
+        "mechanism"
+      ]
+    },
+    "output_payload": {
+      "snippets": [
+        {
+          "text": "The Transformer replaces recurrence with self-attention, allowing each token to attend to all others in parallel. The model uses multi-head attention, positional encodings, residual connections, and feed-forward sublayers.",
+          "url": "https://arxiv.org/abs/1706.03762",
+          "title": "Attention Is All You Need"
+        },
+        {
+          "text": "Transformers became foundational for modern language models because they scale well with data and compute and handle long-range dependencies more effectively than many earlier recurrent architectures.",
+          "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+          "title": "Transformer (machine learning model)"
+        }
+      ]
+    }
+  },
+  {
+    "step": "initial_summarize",
+    "agent": "SummarizerAgent",
+    "input_payload": {
+      "sub_question": "What mechanisms or components explain how it works?",
+      "snippets": [
+        {
+          "text": "The Transformer replaces recurrence with self-attention, allowing each token to attend to all others in parallel. The model uses multi-head attention, positional encodings, residual connections, and feed-forward sublayers.",
+          "url": "https://arxiv.org/abs/1706.03762",
+          "title": "Attention Is All You Need"
+        },
+        {
+          "text": "Transformers became foundational for modern language models because they scale well with data and compute and handle long-range dependencies more effectively than many earlier recurrent architectures.",
+          "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+          "title": "Transformer (machine learning model)"
+        }
+      ]
+    },
+    "output_payload": {
+      "facts": [
+        {
+          "claim": "The Transformer replaces recurrence with self-attention, allowing each token to attend to all others in parallel. The model uses multi-head attention, positional encodings, residual connections, and feed-forward sublayers.",
+          "source_url": "https://arxiv.org/abs/1706.03762",
+          "confidence": 0.8,
+          "sub_question": "What mechanisms or components explain how it works?",
+          "possibly_unreliable": false
+        },
+        {
+          "claim": "Transformers became foundational for modern language models because they scale well with data and compute and handle long-range dependencies more effectively than many earlier recurrent architectures.",
+          "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+          "confidence": 0.8,
+          "sub_question": "What mechanisms or components explain how it works?",
+          "possibly_unreliable": false
+        }
+      ]
+    }
+  },
+  {
+    "step": "initial_retrieve",
+    "agent": "RetrieverAgent",
+    "input_payload": {
+      "sub_question": "What are the main innovations, impacts, or proposed mitigations?",
+      "keywords": [
+        "What",
+        "are",
+        "the",
+        "environmental",
+        "and",
+        "applications",
+        "limitations"
+      ]
+    },
+    "output_payload": {
+      "snippets": [
+        {
+          "text": "The Transformer replaces recurrence with self-attention, allowing each token to attend to all others in parallel. The model uses multi-head attention, positional encodings, residual connections, and feed-forward sublayers.",
+          "url": "https://arxiv.org/abs/1706.03762",
+          "title": "Attention Is All You Need"
+        },
+        {
+          "text": "Transformers became foundational for modern language models because they scale well with data and compute and handle long-range dependencies more effectively than many earlier recurrent architectures.",
+          "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+          "title": "Transformer (machine learning model)"
+        }
+      ]
+    }
+  },
+  {
+    "step": "initial_summarize",
+    "agent": "SummarizerAgent",
+    "input_payload": {
+      "sub_question": "What are the main innovations, impacts, or proposed mitigations?",
+      "snippets": [
+        {
+          "text": "The Transformer replaces recurrence with self-attention, allowing each token to attend to all others in parallel. The model uses multi-head attention, positional encodings, residual connections, and feed-forward sublayers.",
+          "url": "https://arxiv.org/abs/1706.03762",
+          "title": "Attention Is All You Need"
+        },
+        {
+          "text": "Transformers became foundational for modern language models because they scale well with data and compute and handle long-range dependencies more effectively than many earlier recurrent architectures.",
+          "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+          "title": "Transformer (machine learning model)"
+        }
+      ]
+    },
+    "output_payload": {
+      "facts": [
+        {
+          "claim": "The Transformer replaces recurrence with self-attention, allowing each token to attend to all others in parallel. The model uses multi-head attention, positional encodings, residual connections, and feed-forward sublayers.",
+          "source_url": "https://arxiv.org/abs/1706.03762",
+          "confidence": 0.8,
+          "sub_question": "What are the main innovations, impacts, or proposed mitigations?",
+          "possibly_unreliable": false
+        },
+        {
+          "claim": "Transformers became foundational for modern language models because they scale well with data and compute and handle long-range dependencies more effectively than many earlier recurrent architectures.",
+          "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+          "confidence": 0.8,
+          "sub_question": "What are the main innovations, impacts, or proposed mitigations?",
+          "possibly_unreliable": false
+        }
+      ]
+    }
+  },
+  {
+    "step": "critic_round_1",
+    "agent": "CriticAgent",
+    "input_payload": {
+      "all_facts": [
+        {
+          "claim": "The Transformer replaces recurrence with self-attention, allowing each token to attend to all others in parallel. The model uses multi-head attention, positional encodings, residual connections, and feed-forward sublayers.",
+          "source_url": "https://arxiv.org/abs/1706.03762",
+          "confidence": 0.8,
+          "sub_question": "What is the core problem or topic being studied?",
+          "possibly_unreliable": false
+        },
+        {
+          "claim": "Transformers became foundational for modern language models because they scale well with data and compute and handle long-range dependencies more effectively than many earlier recurrent architectures.",
+          "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+          "confidence": 0.8,
+          "sub_question": "What is the core problem or topic being studied?",
+          "possibly_unreliable": false
+        },
+        {
+          "claim": "The Transformer replaces recurrence with self-attention, allowing each token to attend to all others in parallel. The model uses multi-head attention, positional encodings, residual connections, and feed-forward sublayers.",
+          "source_url": "https://arxiv.org/abs/1706.03762",
+          "confidence": 0.8,
+          "sub_question": "What mechanisms or components explain how it works?",
+          "possibly_unreliable": false
+        },
+        {
+          "claim": "Transformers became foundational for modern language models because they scale well with data and compute and handle long-range dependencies more effectively than many earlier recurrent architectures.",
+          "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+          "confidence": 0.8,
+          "sub_question": "What mechanisms or components explain how it works?",
+          "possibly_unreliable": false
+        },
+        {
+          "claim": "The Transformer replaces recurrence with self-attention, allowing each token to attend to all others in parallel. The model uses multi-head attention, positional encodings, residual connections, and feed-forward sublayers.",
+          "source_url": "https://arxiv.org/abs/1706.03762",
+          "confidence": 0.8,
+          "sub_question": "What are the main innovations, impacts, or proposed mitigations?",
+          "possibly_unreliable": false
+        },
+        {
+          "claim": "Transformers became foundational for modern language models because they scale well with data and compute and handle long-range dependencies more effectively than many earlier recurrent architectures.",
+          "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+          "confidence": 0.8,
+          "sub_question": "What are the main innovations, impacts, or proposed mitigations?",
+          "possibly_unreliable": false
+        }
+      ],
+      "sub_questions": [
+        "What is the core problem or topic being studied?",
+        "What mechanisms or components explain how it works?",
+        "What are the main innovations, impacts, or proposed mitigations?"
+      ]
+    },
+    "output_payload": {
+      "gaps": [],
+      "requery_needed": false,
+      "requery_questions": []
+    }
+  },
+  {
+    "step": "write",
+    "agent": "WriterAgent",
+    "input_payload": {
+      "question": "What are the environmental and social impacts of lithium mining for electric vehicle batteries?",
+      "scope": "Focused overview of: What are the environmental and social impacts of lithium mining for electric vehicle batteries?",
+      "sub_questions": [
+        "What is the core problem or topic being studied?",
+        "What mechanisms or components explain how it works?",
+        "What are the main innovations, impacts, or proposed mitigations?"
+      ],
+      "all_facts": [
+        {
+          "claim": "The Transformer replaces recurrence with self-attention, allowing each token to attend to all others in parallel. The model uses multi-head attention, positional encodings, residual connections, and feed-forward sublayers.",
+          "source_url": "https://arxiv.org/abs/1706.03762",
+          "confidence": 0.8,
+          "sub_question": "What is the core problem or topic being studied?",
+          "possibly_unreliable": false
+        },
+        {
+          "claim": "Transformers became foundational for modern language models because they scale well with data and compute and handle long-range dependencies more effectively than many earlier recurrent architectures.",
+          "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+          "confidence": 0.8,
+          "sub_question": "What is the core problem or topic being studied?",
+          "possibly_unreliable": false
+        },
+        {
+          "claim": "The Transformer replaces recurrence with self-attention, allowing each token to attend to all others in parallel. The model uses multi-head attention, positional encodings, residual connections, and feed-forward sublayers.",
+          "source_url": "https://arxiv.org/abs/1706.03762",
+          "confidence": 0.8,
+          "sub_question": "What mechanisms or components explain how it works?",
+          "possibly_unreliable": false
+        },
+        {
+          "claim": "Transformers became foundational for modern language models because they scale well with data and compute and handle long-range dependencies more effectively than many earlier recurrent architectures.",
+          "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+          "confidence": 0.8,
+          "sub_question": "What mechanisms or components explain how it works?",
+          "possibly_unreliable": false
+        },
+        {
+          "claim": "The Transformer replaces recurrence with self-attention, allowing each token to attend to all others in parallel. The model uses multi-head attention, positional encodings, residual connections, and feed-forward sublayers.",
+          "source_url": "https://arxiv.org/abs/1706.03762",
+          "confidence": 0.8,
+          "sub_question": "What are the main innovations, impacts, or proposed mitigations?",
+          "possibly_unreliable": false
+        },
+        {
+          "claim": "Transformers became foundational for modern language models because they scale well with data and compute and handle long-range dependencies more effectively than many earlier recurrent architectures.",
+          "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+          "confidence": 0.8,
+          "sub_question": "What are the main innovations, impacts, or proposed mitigations?",
+          "possibly_unreliable": false
+        }
+      ]
+    },
+    "output_payload": {
+      "markdown_preview": "# Research Report\n\n## Executive Summary\n\nThis report addresses: **What are the environmental and social impacts of lithium mining for electric vehicle batteries?**. The findings below are limited to facts collected by the pipeline.\n\n## Scope\n\nFocused overview of: What are the environmental and social impacts of lithium mining for electric vehicle batteries?\n\n## What is the core problem or topic being studied?\n\n- The Transformer replaces recurrence with self-attention, allowing each token to attend to all others in parallel. The model uses multi-head attention, positional encodings, residual connections, and feed-forward sublayers. ([source](https://arxiv.org/abs/1706.03762))\n- Transformers became foundational for modern language models because they scale well with data and compute and handle long-range dependencies more effectively than many earlier recurrent architectures. ([source](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)))\n\n## What mechanisms or components explain how it works?\n\n- The Transformer replaces recurrence with self-attention, allowing each token to attend to all others in parallel. The model uses multi-head attention, positional encodings, residual connections, and feed-forward sublayers. ([source](https://arxiv.org/abs/1706.03762))\n- Transformers became foundational for modern language models because they scale well with data and compute and handle long-range dependencies more effectively than many earlier recurrent architectures. ([source](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)))\n\n## What are the main innovations, impacts, or proposed mitigations?\n\n- The Transformer replaces recurrence with self-attention, allowing each token to attend to all others in parallel. The model uses multi-head attention, positional encodings, residual connections, and feed-forward sublayers. ([source](https://arxiv.org/abs/1706.03762))\n- Transformers became foundational for modern language models because they sc"
+    }
+  }
+]
